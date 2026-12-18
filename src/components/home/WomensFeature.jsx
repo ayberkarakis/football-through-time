@@ -13,7 +13,7 @@ export default function WomensFeature() {
     <section className="bg-forest py-16 text-cream sm:py-24">
       <Container className="grid items-center gap-12 lg:grid-cols-2">
         <div>
-          <p className="text-sm font-semibold uppercase tracking-widest text-gold">
+          <p className="text-sm font-semibold uppercase tracking-widest text-gold-light">
             Feature
           </p>
           <h2 className="mt-4 text-title">The game women were shut out of</h2>

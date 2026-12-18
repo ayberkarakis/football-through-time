@@ -9,7 +9,7 @@ import PullQuote from '../ui/PullQuote.jsx'
 
 /** Dedicated section on women's football and the 1921 FA ban. */
 export default function WomensFootballFeature() {
-  const { title, intro, impact, quote, milestones, sourceIds } = womensFootball
+  const { title, intro, reasons, impact, quote, milestones, sourceIds } = womensFootball
 
   return (
     <section
@@ -18,7 +18,7 @@ export default function WomensFootballFeature() {
       className="scroll-mt-16 bg-forest py-16 text-cream sm:py-24"
     >
       <Container>
-        <p className="text-sm font-semibold uppercase tracking-widest text-gold">
+        <p className="text-sm font-semibold uppercase tracking-widest text-gold-light">
           Case study
         </p>
         <h2 id="womens-football-title" className="mt-4 max-w-3xl text-title">
@@ -33,7 +33,13 @@ export default function WomensFootballFeature() {
             sources={quote.sourceIds.map((id) => sourcesById[id])}
           />
           <div>
-            <h3 className="text-2xl">What the ban meant</h3>
+            <h3 className="text-2xl">Why the FA said it acted</h3>
+            <ul className="mt-3 list-disc space-y-3 pl-5 text-lg leading-relaxed">
+              {reasons.map((reason) => (
+                <li key={reason}>{reason}</li>
+              ))}
+            </ul>
+            <h3 className="mt-10 text-2xl">What the ban meant</h3>
             <p className="mt-3 text-lg leading-relaxed">{impact}</p>
           </div>
         </div>

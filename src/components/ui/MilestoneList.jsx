@@ -3,7 +3,7 @@
  * Use tone="dark" on navy or green backgrounds.
  */
 export default function MilestoneList({ items, tone = 'light' }) {
-  const yearColor = tone === 'dark' ? 'text-gold' : 'text-bronze'
+  const yearColor = tone === 'dark' ? 'text-gold-light' : 'text-bronze'
   const rule = tone === 'dark' ? 'border-cream/30' : 'border-navy/30'
 
   return (

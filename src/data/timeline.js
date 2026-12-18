@@ -76,7 +76,7 @@ export const timeline = [
     era: "codification",
     title: "Professionalism and the Football League",
     summary:
-      "The FA legalised paid players in 1885. In 1888 twelve clubs founded the Football League, the first national league competition.",
+      "In 1885 the FA legalised paid players, with conditions: professionals had to be registered, and clubs could pay only players born or living near the ground. In 1888 twelve clubs founded the Football League, the first professional league.",
     sourceIds: ["mason1980", "russell1997"],
   },
   {
@@ -86,7 +86,7 @@ export const timeline = [
     era: "codification",
     title: "FIFA is founded in Paris",
     summary:
-      "Seven European national associations created FIFA to organise international football. It later became the world governing body and organiser of the World Cup.",
+      "Six national associations (Belgium, Denmark, France, the Netherlands, Sweden and Switzerland) took part, with Madrid FC representing Spain. FIFA later became the world governing body and organiser of the World Cup.",
     sourceIds: ["goldblatt2006"],
   },
   {
@@ -108,7 +108,7 @@ export const timeline = [
     era: "global",
     title: "The FA bans women's football from its grounds",
     summary:
-      "The FA told its member clubs not to allow women's matches on their grounds. This cut women's teams off from the main pitches, crowds and referees. The restriction lasted until 1971.",
+      "The FA told its member clubs to refuse their grounds to women's matches. It gave two reasons: that football was unsuitable for women, and that some matches were badly run, with too little of the money going to charity. The restriction lasted until 1971.",
     sourceIds: ["williams2003"],
   },
   {

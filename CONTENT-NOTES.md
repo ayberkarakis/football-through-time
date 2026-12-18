@@ -32,8 +32,8 @@ These facts were confirmed in at least one online source during step 4:
 I wrote these from general knowledge of the literature and could not check page numbers:
 
 1. **Book references.** All book entries are real publications, but I have not read the exact pages. For each claim, open the book and add page numbers to in-text citations if your instructor requires them.
-2. **The FA's 1921 statement.** The quotation on the Society page is widely reproduced. Confirm the exact wording in Williams (2003) or a primary source.
-3. **1314 London proclamation, 1580 calcio rule book, FIFA's founding in 1904.** Standard facts, cited to Goldblatt (2006). Confirm in the relevant chapters.
+2. **The FA's 1921 statement.** The quotation on the Society page is widely reproduced. The site now shows it as an extract and paraphrases the FA's second reason (conditions of matches and use of the takings). Confirm the exact wording in Williams (2003) or a primary source.
+3. **1314 London proclamation, 1580 calcio rule book, FIFA's founding in 1904.** Standard facts, cited to Goldblatt (2006). Confirm in the relevant chapters. The corrected FIFA wording (six associations plus Madrid FC for Spain) comes from FIFA's own account, which is not yet in the Sources list; add it if you can open the page. The 1885 conditions (registration, birth or residence near the ground) should be checked in Mason (1980) or Russell (1997).
 4. **Nigeria and Türkiye.** Source coverage is thinnest here. Consider adding a Turkish academic article and an additional Nigerian football history.
 5. **Web sources marked n.d.** Add publication dates from the live pages. The South China Morning Post article has no date recorded.
 6. **Japan 1873.** Credited to the Japan FA's own history; Manzenreiter & Horne (2004) is the book reference.

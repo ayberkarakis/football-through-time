@@ -116,7 +116,7 @@ export const sources = [
     id: "williams2003",
     type: "book",
     inText: "Williams, 2003",
-    apa: "Williams, J. (2003). *A game for rough girls? A history of women's football in England*. Routledge.",
+    apa: "Williams, J. (2003). *A game for rough girls? A history of women's football in Britain*. Routledge.",
   },
   {
     id: "williams2007",
@@ -144,7 +144,7 @@ export const sources = [
     id: "dailysabah2018",
     type: "web",
     inText: "Daily Sabah, 2018",
-    apa: "Daily Sabah. (2018, April 2). *Football passion introduced by foreigners became a national pride*. https://dailysabah.com/feature/2018/04/02/football-passion-introduced-by-foreigners-became-a-national-pride",
+    apa: "Daily Sabah. (2018, April 2). *Football passion: Introduced by foreigners became a national pride*. https://dailysabah.com/feature/2018/04/02/football-passion-introduced-by-foreigners-became-a-national-pride",
   },
   {
     id: "espn2018",

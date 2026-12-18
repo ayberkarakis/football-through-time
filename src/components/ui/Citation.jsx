@@ -8,7 +8,7 @@ export default function Citation({ source }) {
   return (
     <Link
       to={`/sources#${source.id}`}
-      className="text-[0.9em] underline decoration-gold decoration-2 underline-offset-4 hover:decoration-current"
+      className="inline-block py-1 text-[0.9em] underline decoration-gold decoration-2 underline-offset-4 hover:decoration-current"
     >
       ({source.inText})
     </Link>

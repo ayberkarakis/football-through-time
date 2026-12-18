@@ -12,7 +12,7 @@ export default function ThemeCard({ theme, number }) {
       <p className="font-display text-4xl text-bronze" aria-hidden="true">
         {String(number).padStart(2, '0')}
       </p>
-      <h3 className="mt-2 text-3xl leading-tight">{theme.title}</h3>
+      <h2 className="mt-2 text-3xl leading-tight">{theme.title}</h2>
       <p className="mt-3 text-lg leading-relaxed">{theme.summary}</p>
 
       <ul className="mt-6 flex-1 space-y-3 border-t border-navy/30 pt-6">

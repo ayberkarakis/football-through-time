@@ -33,7 +33,7 @@ export const societyThemes = [
     points: [
       "The game was codified by middle-class men from schools, universities and London clubs.",
       "Northern and Midland industrial towns produced the crowds and, increasingly, the players.",
-      "The legalisation of professionalism in 1885 settled a long dispute between amateur ideals and paid players.",
+      "The FA legalised professionalism in 1885 after a long dispute with amateur ideals, but with limits: players had to be registered, and clubs could pay only those born or living near the ground.",
     ],
     sourceIds: ["mason1980", "russell1997"],
   },
@@ -55,11 +55,15 @@ export const womensFootball = {
   title: "Women's football and the 1921 ban",
   intro:
     "Women's football drew huge crowds after the First World War. In 1921 the English FA effectively shut it out of mainstream football.",
+  reasons: [
+    "Gender: the FA Council stated that football was unsuitable for women and should not be encouraged.",
+    "Money: it also said some matches had been badly arranged and that too much of the takings went on expenses, not charity. Many women's matches had been played to raise money for good causes.",
+  ],
   impact:
     "Women's teams were cut off from the main pitches, crowds and referees. Clubs kept playing elsewhere, and women organised their own association in 1969.",
   quote: {
-    text: "The game of football is quite unsuitable for females and ought not to be encouraged.",
-    attribution: "FA Council statement, December 1921",
+    text: "[T]he game of football is quite unsuitable for females and ought not to be encouraged.",
+    attribution: "FA Council statement, 5 December 1921 (extract)",
     sourceIds: ["williams2003"],
   },
   milestones: [
