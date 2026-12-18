@@ -6,6 +6,7 @@ export const countries = [
     name: "England",
     region: "Europe",
     keyYear: "1863",
+    keyYearNote: "FA founded",
     headline: "Codifying the game",
     arrival:
       "Folk football was widespread; public schools and clubs turned it into a written code.",
@@ -23,6 +24,7 @@ export const countries = [
     name: "Brazil",
     region: "South America",
     keyYear: "1894",
+    keyYearNote: "Charles Miller brings the game to São Paulo",
     headline: "From elite pastime to national symbol",
     arrival:
       "Charles Miller, a Brazilian-born man educated in England, brought equipment and rules to São Paulo in 1894.",
@@ -40,6 +42,7 @@ export const countries = [
     name: "Argentina",
     region: "South America",
     keyYear: "1893",
+    keyYearNote: "Early league season",
     headline: "British schools, local style",
     arrival:
       "British railway workers, sailors and schools introduced the game in Buenos Aires in the 19th century.",
@@ -57,6 +60,7 @@ export const countries = [
     name: "Italy",
     region: "Europe",
     keyYear: "1893",
+    keyYearNote: "Genoa founded",
     headline: "Football and the state",
     arrival:
       "Genoa was founded in 1893 as a cricket and athletic club. It is Italy's oldest surviving football club.",
@@ -74,6 +78,7 @@ export const countries = [
     name: "Germany",
     region: "Europe",
     keyYear: "1900",
+    keyYearNote: "German FA (DFB) founded",
     headline: "Rebuilding through football",
     arrival:
       "The German Football Association (DFB) was founded in 1900 after early clubs formed in the 1880s and 1890s.",
@@ -91,6 +96,7 @@ export const countries = [
     name: "Türkiye",
     region: "Europe / Asia",
     keyYear: "1905",
+    keyYearNote: "Galatasaray founded",
     headline: "An Ottoman city league",
     arrival:
       "Football was introduced in the Ottoman Empire by foreign residents, especially the English, and then taken up by local students and clubs.",
@@ -108,6 +114,7 @@ export const countries = [
     name: "Nigeria",
     region: "Africa",
     keyYear: "1996",
+    keyYearNote: "Olympic gold medal",
     headline: "Colonial game, African success",
     arrival:
       "The game spread through British colonial schools, the military and the civil service.",
@@ -125,6 +132,7 @@ export const countries = [
     name: "Japan",
     region: "Asia",
     keyYear: "1873",
+    keyYearNote: "Football taught at a Tokyo naval academy",
     headline: "From naval school to J.League",
     arrival:
       "The Japan Football Association credits Royal Navy officer Archibald Douglas with teaching the game at a naval academy in Tokyo in 1873.",

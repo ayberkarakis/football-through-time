@@ -46,7 +46,10 @@ timeline.forEach((e, i) => {
   if (i > 0 && e.year < timeline[i - 1].year) errors.push(`timeline "${e.id}": out of order`)
 })
 
-countries.forEach((c) => cites('country', c))
+countries.forEach((c) => {
+  cites('country', c)
+  if (!c.keyYearNote) errors.push(`country "${c.id}": missing keyYearNote`)
+})
 societyThemes.forEach((t) => cites('society', t))
 cites('women', womensFootball)
 cites('women quote', womensFootball.quote)

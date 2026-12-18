@@ -1,0 +1,60 @@
+import { CircleDot } from 'lucide-react'
+import { sourcesById } from '../../data/sources.js'
+import Citation from '../ui/Citation.jsx'
+
+/** The full story for one country. */
+export default function CountryDetail({ country }) {
+  return (
+    <section
+      id="country-detail"
+      aria-labelledby="country-name"
+      className="grid gap-8 border-t-6 border-double border-navy bg-parchment p-6 sm:p-10 lg:grid-cols-[16rem_1fr] lg:gap-12"
+    >
+      <div>
+        <p className="font-display text-6xl leading-none text-forest sm:text-7xl">
+          {country.keyYear}
+        </p>
+        <p className="mt-3 text-sm font-semibold uppercase tracking-widest text-bronze">
+          {country.keyYearNote}
+        </p>
+        <p className="mt-6 text-sm uppercase tracking-wider text-slate">
+          {country.region}
+        </p>
+      </div>
+
+      <div>
+        <p className="text-sm font-semibold uppercase tracking-widest text-bronze">
+          {country.headline}
+        </p>
+        <h2 id="country-name" className="mt-2 text-title">
+          {country.name}
+        </h2>
+
+        <h3 className="mt-8 font-sans text-sm font-semibold uppercase tracking-widest">
+          How the game arrived
+        </h3>
+        <p className="mt-2 text-lg leading-relaxed">{country.arrival}</p>
+
+        <h3 className="mt-8 font-sans text-sm font-semibold uppercase tracking-widest">
+          What happened next
+        </h3>
+        <p className="mt-2 text-lg leading-relaxed">{country.summary}</p>
+
+        <ul className="mt-8 space-y-3 border-t border-navy/30 pt-6">
+          {country.highlights.map((highlight) => (
+            <li key={highlight} className="flex gap-3">
+              <CircleDot className="mt-1 size-4 shrink-0 text-forest" aria-hidden="true" />
+              {highlight}
+            </li>
+          ))}
+        </ul>
+
+        <p className="mt-6 flex flex-wrap gap-x-2">
+          {country.sourceIds.map((id) => (
+            <Citation key={id} source={sourcesById[id]} />
+          ))}
+        </p>
+      </div>
+    </section>
+  )
+}
