@@ -5,6 +5,7 @@ import Citation from '../components/ui/Citation.jsx'
 import Container from '../components/ui/Container.jsx'
 import Figure from '../components/ui/Figure.jsx'
 import SectionHeading from '../components/ui/SectionHeading.jsx'
+import usePageTitle from '../hooks/usePageTitle.js'
 
 // Design reference used during development. Not part of the site navigation.
 
@@ -21,8 +22,10 @@ const colors = [
 const sampleSource = { id: 'sample', inText: 'Author, Year' }
 
 export default function StyleGuide() {
+  usePageTitle('Style guide')
+
   return (
-    <main>
+    <>
       <section className="bg-navy py-20 text-cream sm:py-28">
         <Container>
           <h1 className="max-w-4xl text-hero">
@@ -109,6 +112,6 @@ export default function StyleGuide() {
           />
         </section>
       </Container>
-    </main>
+    </>
   )
 }

@@ -1,9 +1,12 @@
 import Button from '../components/ui/Button.jsx'
+import usePageTitle from '../hooks/usePageTitle.js'
 import Container from '../components/ui/Container.jsx'
 
 export default function NotFound() {
+  usePageTitle('Page not found')
+
   return (
-    <main className="flex min-h-svh items-center bg-navy py-20 text-cream">
+    <div className="flex min-h-[70svh] items-center bg-navy py-20 text-cream">
       <Container>
         <h1 className="text-hero">Page not found</h1>
         <p className="mt-6 text-lg">This page does not exist or has moved.</p>
@@ -11,6 +14,6 @@ export default function NotFound() {
           Back to home
         </Button>
       </Container>
-    </main>
+    </div>
   )
 }
