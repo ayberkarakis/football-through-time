@@ -55,6 +55,8 @@ export const womensFootball = {
   title: "Women's football and the 1921 ban",
   intro:
     "Women's football drew huge crowds after the First World War. In 1921 the English FA effectively shut it out of mainstream football.",
+  impact:
+    "Women's teams were cut off from the main pitches, crowds and referees. Clubs kept playing elsewhere, and women organised their own association in 1969.",
   quote: {
     text: "The game of football is quite unsuitable for females and ought not to be encouraged.",
     attribution: "FA Council statement, December 1921",

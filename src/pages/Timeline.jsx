@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useSearchParams } from 'react-router'
 import FilterBar from '../components/timeline/FilterBar.jsx'
 import TimelineItem from '../components/timeline/TimelineItem.jsx'
 import Container from '../components/ui/Container.jsx'
@@ -20,7 +20,11 @@ function matchesFilter(event, filter) {
 
 export default function Timeline() {
   usePageTitle('Timeline')
-  const [filter, setFilter] = useState('all')
+  // The active filter lives in the URL (?filter=women), so a link can open a filtered view.
+  const [searchParams, setSearchParams] = useSearchParams()
+  const requested = searchParams.get('filter')
+  const filter = filters.some((f) => f.id === requested) ? requested : 'all'
+  const setFilter = (id) => setSearchParams(id === 'all' ? {} : { filter: id }, { replace: true })
 
   const visible = timeline.filter((event) => matchesFilter(event, filter))
 
