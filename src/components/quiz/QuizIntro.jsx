@@ -1,0 +1,29 @@
+import { ArrowRight, BookOpen, ListChecks, Shuffle } from 'lucide-react'
+import Button from '../ui/Button.jsx'
+
+export default function QuizIntro({ total, onStart }) {
+  const points = [
+    { Icon: ListChecks, text: `${total} multiple-choice questions on the history in this site.` },
+    { Icon: BookOpen, text: 'After each answer you see an explanation and its source.' },
+    { Icon: Shuffle, text: 'Questions and answers are shuffled every time you play.' },
+  ]
+
+  return (
+    <section aria-labelledby="quiz-intro-title">
+      <h2 id="quiz-intro-title" className="text-title">
+        How much do you know?
+      </h2>
+      <ul className="mt-8 space-y-4">
+        {points.map(({ Icon, text }) => (
+          <li key={text} className="flex items-center gap-4 text-lg">
+            <Icon className="size-6 shrink-0 text-forest" aria-hidden="true" />
+            {text}
+          </li>
+        ))}
+      </ul>
+      <Button onClick={onStart} className="mt-10">
+        Start the quiz <ArrowRight className="size-5" aria-hidden="true" />
+      </Button>
+    </section>
+  )
+}

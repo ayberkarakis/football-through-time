@@ -1,15 +1,52 @@
+import QuestionCard from '../components/quiz/QuestionCard.jsx'
+import QuizIntro from '../components/quiz/QuizIntro.jsx'
+import QuizResult from '../components/quiz/QuizResult.jsx'
 import Container from '../components/ui/Container.jsx'
 import PageHeader from '../components/ui/PageHeader.jsx'
+import { quizQuestions } from '../data/quiz.js'
+import useQuiz from '../hooks/useQuiz.js'
 import usePageTitle from '../hooks/usePageTitle.js'
 
 export default function Quiz() {
   usePageTitle('Quiz')
+  const quiz = useQuiz(quizQuestions)
 
   return (
     <>
-      <PageHeader kicker="Section 6" title="Quiz" intro="Test what you have learned." />
-      <Container className="py-16">
-        <p className="text-slate">Content for this page is coming in step 9.</p>
+      <PageHeader
+        kicker="Section 6"
+        title="Quiz"
+        intro="Test what you have learned about the history of football."
+      />
+
+      <Container className="py-12 sm:py-16">
+        <div className="mx-auto max-w-3xl">
+          {quiz.phase === 'intro' && (
+            <QuizIntro total={quizQuestions.length} onStart={quiz.start} />
+          )}
+
+          {quiz.phase === 'playing' && (
+            <QuestionCard
+              key={quiz.question.id}
+              question={quiz.question}
+              number={quiz.number}
+              total={quiz.total}
+              selected={quiz.selected}
+              isLast={quiz.isLast}
+              onAnswer={quiz.answer}
+              onNext={quiz.next}
+            />
+          )}
+
+          {quiz.phase === 'done' && (
+            <QuizResult
+              score={quiz.score}
+              total={quiz.total}
+              answers={quiz.answers}
+              onRestart={quiz.start}
+            />
+          )}
+        </div>
       </Container>
     </>
   )

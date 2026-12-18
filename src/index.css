@@ -17,6 +17,8 @@
   --color-gold-light: #d6ba70;
   --color-bronze: #735614;
   --color-slate: #4a5266;
+  /* Only for "incorrect" feedback in the quiz. Always paired with an icon and text. */
+  --color-brick: #8a2b2b;
 
   --font-display: 'Gloock', Georgia, serif;
   --font-sans: 'Libre Franklin Variable', Arial, sans-serif;
