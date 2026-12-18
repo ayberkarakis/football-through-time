@@ -1,6 +1,8 @@
 // Checks the content data for mistakes: broken source links, bad quiz answers, duplicate ids.
 // Run with: npm run check:data
 import { countries } from '../src/data/countries.js'
+import { existsSync } from 'node:fs'
+import { imageCredits } from '../src/data/imageCredits.js'
 import { quizQuestions } from '../src/data/quiz.js'
 import { societyThemes, womensFootball } from '../src/data/society.js'
 import { sources } from '../src/data/sources.js'
@@ -67,6 +69,26 @@ quizQuestions.forEach((q) => {
   if (!sections.has(q.section)) errors.push(`quiz "${q.id}": unknown section "${q.section}"`)
   if (!q.explanation) errors.push(`quiz "${q.id}": missing explanation`)
 })
+
+const imageIds = new Set(imageCredits.map((c) => c.id))
+const usedImages = new Set()
+function image(label, owner) {
+  if (!owner.image) return
+  usedImages.add(owner.image)
+  if (!imageIds.has(owner.image)) errors.push(`${label} "${owner.id ?? owner.title}": unknown image "${owner.image}"`)
+}
+timeline.forEach((e) => image('timeline', e))
+countries.forEach((c) => image('country', c))
+societyThemes.forEach((t) => image('society', t))
+image('women person', womensFootball.person)
+technologyTopics.forEach((t) => image('technology', t))
+for (const c of imageCredits) {
+  for (const field of ['file', 'title', 'creator', 'year', 'source', 'url', 'licence', 'alt', 'caption'])
+    if (!c[field]) errors.push(`image "${c.id}": missing ${field}`)
+  if (c.file && !existsSync(new URL(`../src/assets/images/historic/${c.file}`, import.meta.url)))
+    errors.push(`image "${c.id}": file "${c.file}" not found`)
+  if (!usedImages.has(c.id)) warnings.push(`image "${c.id}" is never used`)
+}
 
 for (const id of sourceIds) {
   if (!used.has(id)) warnings.push(`source "${id}" is never cited`)

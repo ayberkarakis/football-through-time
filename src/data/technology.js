@@ -21,6 +21,7 @@ export const technologyTopics = [
   },
   {
     id: "officiating",
+    image: "var-review-2018",
     title: "Goal-line technology and VAR",
     icon: "ScanEye",
     summary:
@@ -56,6 +57,7 @@ export const technologyTopics = [
   },
   {
     id: "digital",
+    image: "fans-selfies-2015",
     title: "Digital media",
     icon: "Smartphone",
     summary:

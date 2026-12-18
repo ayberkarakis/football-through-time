@@ -5,6 +5,7 @@ import Button from '../ui/Button.jsx'
 import Citation from '../ui/Citation.jsx'
 import Container from '../ui/Container.jsx'
 import MilestoneList from '../ui/MilestoneList.jsx'
+import Photo from '../ui/Photo.jsx'
 import PullQuote from '../ui/PullQuote.jsx'
 
 /** Dedicated section on women's football and the 1921 FA ban. */
@@ -54,6 +55,7 @@ export default function WomensFootballFeature() {
 
         <div className="mt-14 grid gap-14 lg:grid-cols-2">
           <div>
+            <Photo id={person.image} label={person.title} className="mb-6 max-w-md" />
             <h3 className="text-2xl">{person.title}</h3>
             <p className="mt-3 text-lg leading-relaxed">{person.text}</p>
           </div>

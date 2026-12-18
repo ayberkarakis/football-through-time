@@ -1,6 +1,7 @@
 import { Users } from 'lucide-react'
 import { sourcesById } from '../../data/sources.js'
 import Citation from '../ui/Citation.jsx'
+import Photo from '../ui/Photo.jsx'
 
 /** One milestone: date on the left, card on the right, joined by a vertical rail. */
 export default function TimelineItem({ event }) {
@@ -30,13 +31,18 @@ export default function TimelineItem({ event }) {
               Women&rsquo;s football
             </p>
           )}
-          <h3 className="text-2xl leading-tight">{event.title}</h3>
-          <p className="mt-3 leading-relaxed">{event.summary}</p>
-          <p className="mt-4 flex flex-wrap gap-x-2">
-            {event.sourceIds.map((id) => (
-              <Citation key={id} source={sourcesById[id]} />
-            ))}
-          </p>
+          <div className={event.image ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_16rem] lg:items-start lg:gap-6' : ''}>
+            <div>
+              <h3 className="text-2xl leading-tight">{event.title}</h3>
+              <p className="mt-3 leading-relaxed">{event.summary}</p>
+              <p className="mt-4 flex flex-wrap gap-x-2">
+                {event.sourceIds.map((id) => (
+                  <Citation key={id} source={sourcesById[id]} />
+                ))}
+              </p>
+            </div>
+            {event.image && <Photo id={event.image} className="mt-5 max-w-sm lg:mt-0" />}
+          </div>
         </article>
       </div>
     </li>

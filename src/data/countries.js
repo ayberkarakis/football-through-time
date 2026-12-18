@@ -4,6 +4,7 @@
 export const countries = [
   {
     id: "england",
+    image: "preston-1888",
     name: "England",
     region: "Europe",
     keyYear: "1863",
@@ -24,6 +25,7 @@ export const countries = [
   },
   {
     id: "brazil",
+    image: "charles-miller",
     name: "Brazil",
     region: "South America",
     keyYear: "1894",
@@ -45,6 +47,7 @@ export const countries = [
   },
   {
     id: "argentina",
+    image: "watson-hutton-1898",
     name: "Argentina",
     region: "South America",
     keyYear: "1893",
@@ -65,6 +68,7 @@ export const countries = [
   },
   {
     id: "italy",
+    image: "italy-1934",
     name: "Italy",
     region: "Europe",
     keyYear: "1893",
@@ -85,6 +89,7 @@ export const countries = [
   },
   {
     id: "germany",
+    image: "germany-1954-trophy",
     name: "Germany",
     region: "Europe",
     keyYear: "1900",
@@ -105,6 +110,7 @@ export const countries = [
   },
   {
     id: "turkiye",
+    image: "galatasaray-1909",
     name: "Türkiye",
     region: "Europe / Asia",
     keyYear: "1905",

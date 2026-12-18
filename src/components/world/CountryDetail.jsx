@@ -1,6 +1,7 @@
 import { CircleDot } from 'lucide-react'
 import { sourcesById } from '../../data/sources.js'
 import Citation from '../ui/Citation.jsx'
+import Photo from '../ui/Photo.jsx'
 
 /** The full story for one country. */
 export default function CountryDetail({ country }) {
@@ -20,6 +21,7 @@ export default function CountryDetail({ country }) {
         <p className="mt-6 text-sm uppercase tracking-wider text-slate">
           {country.region}
         </p>
+        <Photo id={country.image} label={country.name} className="mt-6 max-w-sm lg:max-w-none" />
       </div>
 
       <div>

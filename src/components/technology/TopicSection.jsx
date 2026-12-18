@@ -2,6 +2,7 @@ import { ChartNoAxesCombined, ScanEye, Smartphone, Tv } from 'lucide-react'
 import { sourcesById } from '../../data/sources.js'
 import Citation from '../ui/Citation.jsx'
 import MilestoneList from '../ui/MilestoneList.jsx'
+import Photo from '../ui/Photo.jsx'
 
 const icons = { Tv, ScanEye, ChartNoAxesCombined, Smartphone }
 
@@ -20,6 +21,7 @@ export default function TopicSection({ topic }) {
         <h2 id={`${topic.id}-title`} className="mt-4 text-3xl sm:text-4xl">
           {topic.title}
         </h2>
+        <Photo id={topic.image} label={topic.title} className="mt-6 max-w-sm lg:max-w-none" />
       </div>
 
       <div>

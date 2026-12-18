@@ -1,6 +1,7 @@
 import { CircleDot } from 'lucide-react'
 import { sourcesById } from '../../data/sources.js'
 import Citation from '../ui/Citation.jsx'
+import Photo from '../ui/Photo.jsx'
 
 /** One society theme: number, title, summary, key points and citations. */
 export default function ThemeCard({ theme, number }) {
@@ -9,6 +10,7 @@ export default function ThemeCard({ theme, number }) {
       id={theme.id}
       className="flex scroll-mt-24 flex-col border-t-4 border-forest bg-parchment p-6 sm:p-8"
     >
+      <Photo id={theme.image} label={theme.title} className="mb-6" />
       <p className="font-display text-4xl text-bronze" aria-hidden="true">
         {String(number).padStart(2, '0')}
       </p>

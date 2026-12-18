@@ -49,4 +49,8 @@ I wrote these from general knowledge of the literature and could not check page 
 
 ## Images
 
-`src/data/imageCredits.js` is empty. Add an entry for every image, with the licence, as images are added.
+13 openly licensed or public-domain images are stored in `src/assets/images/historic/` and credited in `src/data/imageCredits.js` (shown on the Sources page). Each licence was read from the file's Wikimedia Commons page. Commons tags are community-reviewed, so re-open each source link before you submit. Several images are prints, paintings or a caricature, not photographs, and each caption says so.
+
+The Dick, Kerr Ladies team photograph has an unknown photographer and an uncertain date (Commons gives 1923); its public-domain status is Commons' claim and is not independently verified.
+
+Placeholders ("Image to be added") remain for: Nigeria, Japan, the Globalization theme, Television and broadcasting, and Data and analytics. Add a verified image and its `imageCredits.js` entry, then set the `image` field on that item.

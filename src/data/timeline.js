@@ -11,6 +11,7 @@ export const eras = [
 export const timeline = [
   {
     id: "cuju",
+    image: "cuju",
     year: -250,
     dateLabel: "c. 3rd–2nd century BCE",
     era: "early",
@@ -31,6 +32,7 @@ export const timeline = [
   },
   {
     id: "calcio",
+    image: "calcio-1688",
     year: 1580,
     dateLabel: "1580",
     era: "early",
@@ -71,6 +73,7 @@ export const timeline = [
   },
   {
     id: "professionalism",
+    image: "preston-1888",
     year: 1885,
     dateLabel: "1885–1888",
     era: "codification",
@@ -91,6 +94,7 @@ export const timeline = [
   },
   {
     id: "dick-kerr",
+    image: "dick-kerr-team",
     theme: "women",
     year: 1920,
     dateLabel: "26 December 1920",
@@ -113,6 +117,7 @@ export const timeline = [
   },
   {
     id: "world-cup-1930",
+    image: "uruguay-goal-1930",
     year: 1930,
     dateLabel: "1930",
     era: "global",
@@ -185,6 +190,7 @@ export const timeline = [
   },
   {
     id: "goal-line-technology",
+    image: "goal-line-diagram",
     year: 2012,
     dateLabel: "July 2012",
     era: "modern",
@@ -195,6 +201,7 @@ export const timeline = [
   },
   {
     id: "var",
+    image: "var-review-2018",
     year: 2018,
     dateLabel: "3 March 2018",
     era: "modern",

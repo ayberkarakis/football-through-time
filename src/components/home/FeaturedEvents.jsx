@@ -4,10 +4,11 @@ import { timeline } from '../../data/timeline.js'
 import Button from '../ui/Button.jsx'
 import Citation from '../ui/Citation.jsx'
 import Container from '../ui/Container.jsx'
+import Photo from '../ui/Photo.jsx'
 import SectionHeading from '../ui/SectionHeading.jsx'
 
-// Three turning points: the rules, the money, and modern technology.
-const featuredIds = ['fa-founded', 'premier-league', 'var']
+// Three turning points: professional football, the first World Cup, and modern technology.
+const featuredIds = ['professionalism', 'world-cup-1930', 'var']
 const featured = featuredIds.map((id) => timeline.find((event) => event.id === id))
 
 export default function FeaturedEvents() {
@@ -16,11 +17,12 @@ export default function FeaturedEvents() {
       <Container>
         <SectionHeading
           title="Three turning points"
-          intro="From written rules to television money to video replays, a few moments changed how football is run, paid for and judged."
+          intro="From the first professional league to the first World Cup to video replays, a few moments changed how football is run, played and judged."
         />
         <ul className="mt-10 grid gap-6 md:grid-cols-3">
           {featured.map((event) => (
             <li key={event.id} className="flex flex-col border-t-4 border-forest bg-parchment p-6">
+              <Photo id={event.image} className="mb-5" />
               <p className="font-display text-3xl text-forest">{event.year}</p>
               <p className="mt-1 text-sm font-semibold uppercase tracking-wider text-bronze">
                 {event.dateLabel}

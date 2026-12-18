@@ -4,6 +4,7 @@
 export const societyThemes = [
   {
     id: "identity",
+    image: "uruguay-goal-1930",
     title: "National identity",
     summary:
       "Success on the pitch can become a story a country tells about itself.",
@@ -16,6 +17,7 @@ export const societyThemes = [
   },
   {
     id: "politics",
+    image: "italy-1934",
     title: "Politics and power",
     summary:
       "Governments have seen football's mass appeal as a tool for prestige and propaganda.",
@@ -27,6 +29,7 @@ export const societyThemes = [
   },
   {
     id: "class",
+    image: "preston-1888",
     title: "Social class",
     summary:
       "Football moved from the public schools to the industrial working class within a generation.",
@@ -75,6 +78,7 @@ export const womensFootball = {
   impact:
     "The ban did not end women's football, but it cut teams off from the main grounds and FA-registered referees. About thirty teams formed the English Ladies' Football Association in Liverpool on 10 December 1921. Matches moved to public parks, rugby grounds and other venues, and teams toured abroad, but crowds and attention fell.",
   person: {
+    image: "dick-kerr-team",
     title: "Lily Parr",
     text: "Lily Parr was the best-known player of the Dick, Kerr team and is believed to have scored around 900 goals in a 30-year career. Dick, Kerr Ladies played about 800 games between 1917 and 1965. Parr went largely unrecognised in her lifetime. In 2002 she became the first woman inducted into the National Football Museum's Hall of Fame.",
     sourceIds: ["faheritage", "manchester2021"],
