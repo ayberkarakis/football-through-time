@@ -1,0 +1,44 @@
+# Content notes
+
+Research status for the historical content in `src/data/`. Read this before submitting.
+
+## Checked against web sources while writing
+
+These facts were confirmed in at least one online source during step 4:
+
+- FA founded 26 October 1863 at the Freemasons' Tavern (FA history page).
+- First international, 30 November 1872, Hamilton Crescent, 0–0 (The FA, 2014).
+- FA ban on women's matches at member grounds, 5 December 1921; lifted 1971.
+- Dick, Kerr Ladies at Goodison Park, Boxing Day 1920, about 53,000 spectators.
+- FIFA's 2004 endorsement of a Chinese origin is disputed by historians outside China.
+- Bosman ruling, 15 December 1995 (Case C-415/93).
+- Goal-line technology approved by IFAB in July 2012; Premier League used Hawk-Eye from 2013–14.
+- VAR approved by IFAB on 3 March 2018 and used at the 2018 World Cup.
+- 1930 World Cup: Uruguay 4–2 Argentina. First Women's World Cup 1991, China (USA 2–1 Norway). 2023: Spain 1–0 England.
+- Match of the Day, 22 August 1964, Liverpool v Arsenal.
+- Sheffield FC (1857) recognised by FIFA as the oldest existing club.
+- Genoa founded 1893 as a cricket and athletic club.
+
+## Sources disagree, so wording is cautious
+
+- **Number of clubs at the FA's first meeting:** sources give 8, 11 or 12. The site gives no number.
+- **Length of the women's ban:** "about 50 years" (1921–1971); some sources say 51.
+- **Charles Miller's return to Brazil:** sources differ on the month in 1894.
+- **Beşiktaş:** founded 1903 as a gymnastics club; the start of its football section is given variously as 1910, 1911 or 1919. The site avoids a date.
+- **Argentina's first league:** one source dates it to 1891, others to 1893. The site says "the 1890s".
+
+## Needs your check before submitting
+
+I wrote these from general knowledge of the literature and could not check page numbers:
+
+1. **Book references.** All book entries are real publications, but I have not read the exact pages. For each claim, open the book and add page numbers to in-text citations if your instructor requires them.
+2. **The FA's 1921 statement.** The quotation on the Society page is widely reproduced. Confirm the exact wording in Williams (2003) or a primary source.
+3. **1314 London proclamation, 1580 calcio rule book, FIFA's founding in 1904.** Standard facts, cited to Goldblatt (2006). Confirm in the relevant chapters.
+4. **Nigeria and Türkiye.** Source coverage is thinnest here. Consider adding a Turkish academic article and an additional Nigerian football history.
+5. **Web sources marked n.d.** Add publication dates from the live pages. The South China Morning Post article has no date recorded.
+6. **Japan 1873.** Credited to the Japan FA's own history; Manzenreiter & Horne (2004) is the book reference.
+7. **Digital media.** The claims are general and lightly sourced. Add a specific source if you expand that topic.
+
+## Images
+
+`src/data/imageCredits.js` is empty. Add an entry for every image, with the licence, as images are added.
