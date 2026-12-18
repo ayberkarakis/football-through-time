@@ -1,1 +1,58 @@
 @import 'tailwindcss';
+@import '@fontsource/gloock';
+@import '@fontsource-variable/libre-franklin/wght.css';
+@import '@fontsource-variable/libre-franklin/wght-italic.css';
+
+@theme {
+  /* Remove Tailwind's default colors so only the project palette is available. */
+  --color-*: initial;
+
+  --color-navy: #14213d;
+  --color-cream: #f5efe0;
+  --color-parchment: #e8dec6;
+  --color-forest: #1f4d36;
+  --color-forest-dark: #163a28;
+  /* Gold is for navy backgrounds. Use bronze for gold-toned text on cream. */
+  --color-gold: #c2a14d;
+  --color-gold-light: #d6ba70;
+  --color-bronze: #735614;
+  --color-slate: #4a5266;
+
+  --font-display: 'Gloock', Georgia, serif;
+  --font-sans: 'Libre Franklin Variable', Arial, sans-serif;
+
+  --text-title: clamp(2rem, 1.4rem + 2.4vw, 3.25rem);
+  --text-title--line-height: 1.1;
+  --text-hero: clamp(2.75rem, 1.2rem + 6.6vw, 6.5rem);
+  --text-hero--line-height: 1;
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-sans text-navy antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    @apply bg-gold text-navy;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
