@@ -40,6 +40,11 @@ export default function CountryDetail({ country }) {
         </h3>
         <p className="mt-2 text-lg leading-relaxed">{country.summary}</p>
 
+        <h3 className="mt-8 font-sans text-sm font-semibold uppercase tracking-widest">
+          What made it distinctive
+        </h3>
+        <p className="mt-2 text-lg leading-relaxed">{country.culture}</p>
+
         <ul className="mt-8 space-y-3 border-t border-navy/30 pt-6">
           {country.highlights.map((highlight) => (
             <li key={highlight} className="flex gap-3">

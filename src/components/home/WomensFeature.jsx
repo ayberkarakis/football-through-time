@@ -7,7 +7,7 @@ import PullQuote from '../ui/PullQuote.jsx'
 
 /** Feature on women's football and the 1921 ban. */
 export default function WomensFeature() {
-  const { quote, intro } = womensFootball
+  const { quote, teaser } = womensFootball
 
   return (
     <section className="bg-forest py-16 text-cream sm:py-24">
@@ -17,7 +17,7 @@ export default function WomensFeature() {
             Feature
           </p>
           <h2 className="mt-4 text-title">The game women were shut out of</h2>
-          <p className="mt-6 max-w-lg text-lg leading-relaxed">{intro}</p>
+          <p className="mt-6 max-w-lg text-lg leading-relaxed">{teaser}</p>
           <Button to="/society" variant="gold" className="mt-8">
             Read the story <ArrowRight className="size-5" aria-hidden="true" />
           </Button>

@@ -97,8 +97,8 @@ export const timeline = [
     era: "global",
     title: "Dick, Kerr Ladies draw 53,000 fans",
     summary:
-      "A women's charity match at Goodison Park, Liverpool, drew a crowd of about 53,000. Dick, Kerr Ladies, from Preston, were the leading women's team of the period.",
-    sourceIds: ["newsham1997", "williams2003"],
+      "A women's charity match at Goodison Park, Liverpool, drew about 53,000 people. Dick, Kerr Ladies, from a Preston factory, were the leading women's team of the period.",
+    sourceIds: ["newsham1997", "williams2003", "manchester2021"],
   },
   {
     id: "fa-ban",
@@ -108,8 +108,8 @@ export const timeline = [
     era: "global",
     title: "The FA bans women's football from its grounds",
     summary:
-      "The FA told its member clubs to refuse their grounds to women's matches. It gave two reasons: that football was unsuitable for women, and that some matches were badly run, with too little of the money going to charity. The restriction lasted until 1971.",
-    sourceIds: ["williams2003"],
+      "The FA told its member clubs to refuse their grounds to women's matches, saying the game was unsuitable for women and that some matches were badly run. See the Society page for the full context.",
+    sourceIds: ["williams2003", "manchester2021", "faheritage"],
   },
   {
     id: "world-cup-1930",
@@ -138,7 +138,7 @@ export const timeline = [
     era: "global",
     title: "Match of the Day begins",
     summary:
-      "The BBC's first edition showed Liverpool against Arsenal. The programme made recorded league highlights a weekly television habit.",
+      "The BBC's first edition showed Liverpool against Arsenal. It is recorded as the longest-running football television show in the world.",
     sourceIds: ["guinness"],
   },
   {
@@ -149,8 +149,8 @@ export const timeline = [
     era: "global",
     title: "The FA lifts its restrictions on women's football",
     summary:
-      "After women's clubs formed the Women's FA in 1969, the FA ended its ban in 1971. The restriction had lasted about 50 years.",
-    sourceIds: ["williams2003"],
+      "After women's clubs formed the Women's Football Association in 1969, the FA changed its rules in June 1971 to allow women's matches on affiliated grounds. UEFA had urged national associations to take over women's football the same year.",
+    sourceIds: ["williams2003", "faheritage"],
   },
   {
     id: "womens-world-cup-1991",
@@ -170,8 +170,8 @@ export const timeline = [
     era: "modern",
     title: "The Premier League is created",
     summary:
-      "England's top clubs broke away from the Football League to sell their television rights themselves. The move sharply increased the money in the game.",
-    sourceIds: ["boyle2009", "giulianotti1999"],
+      "The top 22 clubs broke away from the Football League to keep all the money from a new television deal. Sky won the live rights with a bid of £304 million over five years.",
+    sourceIds: ["boyle2009", "giulianotti1999", "murray2022"],
   },
   {
     id: "bosman",
@@ -190,7 +190,7 @@ export const timeline = [
     era: "modern",
     title: "Goal-line technology is approved",
     summary:
-      "IFAB, the body that sets the Laws of the Game, approved goal-line technology. The Premier League adopted Hawk-Eye in 2013–14.",
+      "IFAB, the body that sets the Laws of the Game, approved goal-line technology after England's disallowed goal at the 2010 World Cup. The Premier League adopted Hawk-Eye in 2013–14.",
     sourceIds: ["premierleague"],
   },
   {

@@ -53,6 +53,8 @@ countries.forEach((c) => {
 societyThemes.forEach((t) => cites('society', t))
 cites('women', womensFootball)
 cites('women quote', womensFootball.quote)
+cites('women person', womensFootball.person)
+cites('women ending', womensFootball.ending)
 technologyTopics.forEach((t) => cites('technology', t))
 
 const sections = new Set(['timeline', 'world', 'society', 'technology'])

@@ -161,8 +161,14 @@ export const sources = [
   {
     id: "fahistory",
     type: "web",
-    inText: "The FA, n.d.",
-    apa: "The Football Association. (n.d.). *The history of the FA*. https://www.thefa.com/about-football-association/who-we-are/history",
+    inText: "The FA, n.d.-a",
+    apa: "The Football Association. (n.d.-a). *The history of the FA*. https://www.thefa.com/about-football-association/who-we-are/history",
+  },
+  {
+    id: "faheritage",
+    type: "web",
+    inText: "The FA, n.d.-b",
+    apa: "The Football Association. (n.d.-b). *Kicking down barriers: The story of women's football in England*. https://www.thefa.com/womens-girls-football/heritage/kicking-down-barriers",
   },
   {
     id: "fifa1930",
@@ -171,10 +177,46 @@ export const sources = [
     apa: "FIFA. (n.d.). *FIFA World Cup Uruguay 1930*. https://ipt.fifa.com/tournaments/mens/worldcup/1930uruguay",
   },
   {
+    id: "fifa2020pozzo",
+    type: "web",
+    inText: "FIFA, 2020",
+    apa: "FIFA. (2020, March 10). *Pozzo prepares Azzurri push*. https://inside.fifa.com/news/pozzo-prepares-azzurri-push-2769391",
+  },
+  {
     id: "guinness",
     type: "web",
     inText: "Guinness World Records, n.d.",
     apa: "Guinness World Records. (n.d.). *Longest running football (soccer) television show*. https://www.guinnessworldrecords.com/world-records/371709-longest-running-football-soccer-television-show",
+  },
+  {
+    id: "hovemeyer1954",
+    type: "web",
+    inText: "Hövemeyer, n.d.",
+    apa: "Hövemeyer, C. (n.d.). *Celebrating the \"Miracle of Bern\": Soccer World Cup (July 4, 1954)*. German History in Documents and Images. https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/celebrating-the-miracle-of-bern-soccer-world-cup-july-4-1954",
+  },
+  {
+    id: "ifab",
+    type: "web",
+    inText: "IFAB, n.d.",
+    apa: "International Football Association Board. (n.d.). *Video assistant referee (VAR) protocol*. In *Laws of the game*. https://www.theifab.com/laws/latest/video-assistant-referee-var-protocol/",
+  },
+  {
+    id: "jfa",
+    type: "web",
+    inText: "JFA, n.d.",
+    apa: "Japan Football Association. (n.d.). *Origins and history*. https://jfa.jp/eng/about_jfa/history/",
+  },
+  {
+    id: "manchester2021",
+    type: "web",
+    inText: "University of Manchester, 2021",
+    apa: "The University of Manchester. (2021, August 23). *\"Quite unsuitable for females\" – 100 years since women's football ban*. https://www.manchester.ac.uk/about/news/quite-unsuitable-for-females/",
+  },
+  {
+    id: "murray2022",
+    type: "web",
+    inText: "Murray, 2022",
+    apa: "Murray, A. (2022, August 15). *How the Premier League breakaway happened: The first season of 1992/93, as told by its heroes*. FourFourTwo. https://www.fourfourtwo.com/features/199293-premier-league-first-season-sky-sports-man-utd-champions",
   },
   {
     id: "olympics",
@@ -183,10 +225,34 @@ export const sources = [
     apa: "Olympics.com. (n.d.). *All FIFA Women's World Cup winners – Complete list*. https://olympics.com/en/news/fifa-women-world-cup-all-winners-complete-list",
   },
   {
+    id: "opta2023",
+    type: "web",
+    inText: "Whitmore, 2023",
+    apa: "Whitmore, J. (2023, August 8). *What is expected goals (xG)?* The Analyst by Opta. https://theanalyst.com/articles/what-is-expected-goals-xg",
+  },
+  {
+    id: "plglobal2022",
+    type: "web",
+    inText: "Premier League, 2022",
+    apa: "Premier League. (2022, January 21). *League's global support boosting UK appeal*. https://premierleague.com/news/2440534",
+  },
+  {
     id: "premierleague",
     type: "web",
-    inText: "Premier League, n.d.",
-    apa: "Premier League. (n.d.). *The history of goalline technology*. https://www.premierleague.com/en/news/60519",
+    inText: "Premier League, 2013",
+    apa: "Premier League. (2013, April 11). *The history of goalline technology*. https://www.premierleague.com/en/news/60519",
+  },
+  {
+    id: "ekinci2016",
+    type: "web",
+    inText: "Ekinci, 2016",
+    apa: "Ekinci, E. B. (2016, October 14). *Sports culture in Ottoman society*. Daily Sabah. https://www.dailysabah.com/feature/2016/10/14/sports-culture-in-ottoman-society",
+  },
+  {
+    id: "ridgley2016",
+    type: "web",
+    inText: "Ridgley, 2016",
+    apa: "Ridgley, G. (2016, December 13). *The Women's Football Association archive*. British Library. https://www.bl.uk/stories/blogs/posts/the-womens-football-association-archive",
   },
   {
     id: "scmp",

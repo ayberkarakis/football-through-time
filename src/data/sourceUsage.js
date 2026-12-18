@@ -8,7 +8,7 @@ import { timeline } from "./timeline.js"
 const pages = [
   { label: "Timeline", to: "/timeline", items: timeline },
   { label: "Around the World", to: "/world", items: countries },
-  { label: "Society", to: "/society", items: [...societyThemes, womensFootball, womensFootball.quote] },
+  { label: "Society", to: "/society", items: [...societyThemes, womensFootball, womensFootball.quote, womensFootball.person, womensFootball.ending] },
   { label: "Technology", to: "/technology", items: technologyTopics },
   { label: "Quiz", to: "/quiz", items: quizQuestions },
 ]

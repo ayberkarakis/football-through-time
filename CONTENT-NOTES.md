@@ -39,6 +39,14 @@ I wrote these from general knowledge of the literature and could not check page 
 6. **Japan 1873.** Credited to the Japan FA's own history; Manzenreiter & Horne (2004) is the book reference.
 7. **Digital media.** The claims are general and lightly sourced. Add a specific source if you expand that topic.
 
+## Added in Batch 2 (check before submitting)
+
+- **New web sources (opened and read during writing):** University of Manchester (2021), The FA heritage page, British Library WFA blog (2016), IFAB VAR protocol, Opta xG article (2023), Premier League global-reach page (2022), FourFourTwo on the 1992 breakaway (2022), JFA history, FIFA on Pozzo (2020), Daily Sabah on Ottoman sport (2016), German History in Documents (Bern 1954). Dates marked n.d. should be filled in from the live pages.
+- **Self-reported figures:** audience and social media numbers come from the Premier League's own report. Treat them as the league's claims.
+- **From secondary summaries, not yet checked in the books:** Vasco da Gama 1923 and Brazilian professionalism in 1933; Alumni's early titles; Archetti on Argentine style; Azikiwe in Lagos (Alegi); Japan Soccer League as Japan's first national league (JFA page) and its company base; Germany's Bundesliga as the first national league.
+- **Not yet supported by a source on the site:** Türkiye's 2002 third place; Nigeria's AFCON titles; Italy's 1982 and 2006 titles; Argentina's 1978, 1986 and 2022 titles; Japan 1873 (not on the JFA history page).
+- **Thin areas that still need research:** Nigeria, streaming and digital media, club analytics, women's football outside England.
+
 ## Images
 
 `src/data/imageCredits.js` is empty. Add an entry for every image, with the licence, as images are added.

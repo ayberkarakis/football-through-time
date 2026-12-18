@@ -26,6 +26,26 @@ export const researchNotes = [
     note: "FIFA's own account lists six national associations plus Madrid FC for Spain, because the Spanish federation was founded in 1913. This is not yet cited to a FIFA page.",
   },
   {
+    topic: "When the 1921 ban ended",
+    note: "The FA's own heritage page says the Council voted to rescind the resolution in January 1970 and changed its rules in June 1971. A British Library blog says the FA's ruling lasted until December 1969. The site uses 1971, the year the rules changed. Sources also disagree on whether UEFA's call for associations to take over women's football came in 1969 or 1971; the site gives 1971.",
+  },
+  {
+    topic: "Lily Parr's goals",
+    note: "Her total of around 900 goals is an estimate (\"believed to have scored\") because match records from the period are incomplete.",
+  },
+  {
+    topic: "Technology after 2009",
+    note: "Streaming and club-level analytics have few open, checked sources. The site cites the league's own reports for audience figures, which are self-reported, and gives no club-level recruitment claims. Add scholarly or independent sources before expanding these topics.",
+  },
+  {
+    topic: "The Miracle of Bern",
+    note: "A German history source says many saw the 1954 win as the \"true birth\" of the Federal Republic. Some historians call this a national myth, but that view comes from search results (for example a 1994 essay in a German civic-education journal) that have not been read in full.",
+  },
+  {
+    topic: "Argentina, Brazil and Italy",
+    note: "Details such as Alumni's early dominance, Vasco da Gama's 1923 team, professionalism in 1933 and Italy's later titles come from secondary summaries and should be checked in Goldblatt (2006, 2014) and Archetti (1999).",
+  },
+  {
     topic: "Football in Brazil",
     note: "Accounts differ on the month in 1894 when Charles Miller returned from England, so the site gives the year only.",
   },

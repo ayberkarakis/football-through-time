@@ -24,9 +24,17 @@ export default function TopicSection({ topic }) {
 
       <div>
         <p className="text-xl leading-relaxed">{topic.summary}</p>
+        <h3 className="mt-8 font-sans text-sm font-semibold uppercase tracking-widest text-bronze">
+          How it changed football
+        </h3>
+        <p className="mt-2 text-lg leading-relaxed">{topic.changed}</p>
         <div className="mt-8">
           <MilestoneList items={topic.milestones} />
         </div>
+        <h3 className="mt-8 font-sans text-sm font-semibold uppercase tracking-widest text-bronze">
+          Still debated
+        </h3>
+        <p className="mt-2 text-lg leading-relaxed">{topic.debate}</p>
         <p className="mt-6 flex flex-wrap gap-x-2">
           {topic.sourceIds.map((id) => (
             <Citation key={id} source={sourcesById[id]} />

@@ -6,8 +6,8 @@ import Citation from '../ui/Citation.jsx'
 import Container from '../ui/Container.jsx'
 import SectionHeading from '../ui/SectionHeading.jsx'
 
-// Three turning points: the rules, who was excluded, and modern technology.
-const featuredIds = ['fa-founded', 'fa-ban', 'var']
+// Three turning points: the rules, the money, and modern technology.
+const featuredIds = ['fa-founded', 'premier-league', 'var']
 const featured = featuredIds.map((id) => timeline.find((event) => event.id === id))
 
 export default function FeaturedEvents() {
@@ -16,7 +16,7 @@ export default function FeaturedEvents() {
       <Container>
         <SectionHeading
           title="Three turning points"
-          intro="From written rules to video replays, a few moments changed who plays football and how it is judged."
+          intro="From written rules to television money to video replays, a few moments changed how football is run, paid for and judged."
         />
         <ul className="mt-10 grid gap-6 md:grid-cols-3">
           {featured.map((event) => (

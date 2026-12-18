@@ -53,44 +53,69 @@ export const societyThemes = [
 
 export const womensFootball = {
   title: "Women's football and the 1921 ban",
+  // Short line for the home page; the full story is on the Society page.
+  teaser:
+    "Women's football drew huge crowds after the First World War. In 1921 the English FA told its clubs to turn women's matches away.",
   intro:
-    "Women's football drew huge crowds after the First World War. In 1921 the English FA effectively shut it out of mainstream football.",
-  reasons: [
-    "Gender: the FA Council stated that football was unsuitable for women and should not be encouraged.",
-    "Money: it also said some matches had been badly arranged and that too much of the takings went on expenses, not charity. Many women's matches had been played to raise money for good causes.",
+    "The 1921 ban was the result of a wartime boom, a postwar climate that pushed women back toward home life, arguments about money, and a long campaign to undo the decision.",
+  background: [
+    "Women's teams grew quickly in the First World War, when women took over work in munitions factories and heavy industry and football was encouraged at work. The men's league was suspended from 1915, and women's matches drew large crowds, with gate money often going to charity. By 1921 there were around 150 women's clubs.",
+    "Dick, Kerr Ladies, from a Preston factory, became the best-known team. After the war women were mainly expected to return to home life, and historians link the ban to that postwar climate. The FA, however, gave its own reasons.",
   ],
-  impact:
-    "Women's teams were cut off from the main pitches, crowds and referees. Clubs kept playing elsewhere, and women organised their own association in 1969.",
   quote: {
     text: "[T]he game of football is quite unsuitable for females and ought not to be encouraged.",
     attribution: "FA Council statement, 5 December 1921 (extract)",
-    sourceIds: ["williams2003"],
+    sourceIds: ["williams2003", "faheritage"],
+  },
+  reasons: [
+    "Gender: the FA Council stated that football was unsuitable for women and should not be encouraged.",
+    "Money: it also said some matches had been badly arranged and that too much of the takings went on expenses, not charity.",
+    "Other arguments: according to a University of Manchester account, some people claimed football could harm women's health, and there was anger that money raised had gone to support striking miners' families.",
+  ],
+  impact:
+    "The ban did not end women's football, but it cut teams off from the main grounds and FA-registered referees. About thirty teams formed the English Ladies' Football Association in Liverpool on 10 December 1921. Matches moved to public parks, rugby grounds and other venues, and teams toured abroad, but crowds and attention fell.",
+  person: {
+    title: "Lily Parr",
+    text: "Lily Parr was the best-known player of the Dick, Kerr team and is believed to have scored around 900 goals in a 30-year career. Dick, Kerr Ladies played about 800 games between 1917 and 1965. Parr went largely unrecognised in her lifetime. In 2002 she became the first woman inducted into the National Football Museum's Hall of Fame.",
+    sourceIds: ["faheritage", "manchester2021"],
+  },
+  ending: {
+    title: "How the ban ended",
+    paragraphs: [
+      "Women organised for themselves. Representatives of 44 clubs held the first meeting of the Women's Football Association (WFA) in London on 1 November 1969. The FA Council voted in January 1970 to rescind its 1921 resolution, and at its annual meeting on 24 June 1971 the FA changed its rules so that women's matches could be played on affiliated grounds with registered referees.",
+      "UEFA recommended in 1971 that its member associations take charge of women's football, and the FA recognised the WFA in 1972. England's first official women's international, against Scotland in November 1972, was won 3\u20132. In 1993 the WFA handed its work to the FA, saying it no longer had the money to develop the game.",
+    ],
+    sourceIds: ["faheritage", "ridgley2016"],
   },
   milestones: [
     {
       year: "1917",
-      text: "Dick, Kerr Ladies begin playing in Preston, formed by women working at a munitions factory during the First World War.",
-    },
-    {
-      year: "1920",
-      text: "About 53,000 people watch a women's charity match at Goodison Park on Boxing Day.",
+      text: "Dick, Kerr Ladies begin playing in Preston, formed by women working at a munitions factory.",
     },
     {
       year: "1921",
-      text: "The FA bars women's matches from the grounds of its member clubs.",
+      text: "The English Ladies' Football Association is founded in Liverpool days after the FA's decision.",
     },
     {
       year: "1969",
-      text: "Women's clubs form the Women's FA to organise their own game.",
+      text: "The Women's Football Association holds its first meeting, with 44 clubs.",
     },
     {
       year: "1971",
-      text: "The FA lifts its restrictions, about 50 years after introducing them.",
+      text: "The FA changes its rules to allow women's matches on affiliated grounds.",
     },
     {
-      year: "1991",
-      text: "The first FIFA women's world championship is held in China.",
+      year: "1972",
+      text: "The FA recognises the WFA, and England play their first official women's international.",
+    },
+    {
+      year: "1993",
+      text: "The WFA hands responsibility for women's football to the FA.",
+    },
+    {
+      year: "2002",
+      text: "Lily Parr becomes the first woman inducted into the National Football Museum's Hall of Fame.",
     },
   ],
-  sourceIds: ["williams2003", "newsham1997", "williams2007"],
+  sourceIds: ["williams2003", "newsham1997", "williams2007", "manchester2021", "faheritage", "ridgley2016"],
 }
