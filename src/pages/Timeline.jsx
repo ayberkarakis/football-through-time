@@ -1,15 +1,71 @@
+import { useState } from 'react'
+import FilterBar from '../components/timeline/FilterBar.jsx'
+import TimelineItem from '../components/timeline/TimelineItem.jsx'
 import Container from '../components/ui/Container.jsx'
 import PageHeader from '../components/ui/PageHeader.jsx'
+import { eras, timeline } from '../data/timeline.js'
 import usePageTitle from '../hooks/usePageTitle.js'
+
+const filters = [
+  { id: 'all', label: 'All' },
+  ...eras.map(({ id, label }) => ({ id, label })),
+  { id: 'women', label: "Women's football" },
+]
+
+function matchesFilter(event, filter) {
+  if (filter === 'all') return true
+  if (filter === 'women') return event.theme === 'women'
+  return event.era === filter
+}
 
 export default function Timeline() {
   usePageTitle('Timeline')
+  const [filter, setFilter] = useState('all')
+
+  const visible = timeline.filter((event) => matchesFilter(event, filter))
 
   return (
     <>
-      <PageHeader kicker="Section 2" title="Timeline" intro="The milestones that shaped the game, from ancient ball games to the modern era." />
-      <Container className="py-16">
-        <p className="text-slate">Content for this page is coming in step 6.</p>
+      <PageHeader
+        kicker="Section 2"
+        title="Timeline"
+        intro="From ancient ball games to video replays: twenty milestones in the history of football. Filter by era, or follow the story of women's football."
+      />
+
+      <Container className="py-12 sm:py-16">
+        <FilterBar
+          label="Filter milestones"
+          options={filters}
+          value={filter}
+          onChange={setFilter}
+        />
+        <p className="mt-4 text-sm text-slate" aria-live="polite">
+          Showing {visible.length} of {timeline.length} milestones
+        </p>
+
+        <div className="mt-10 space-y-14">
+          {eras.map((era) => {
+            const events = visible.filter((event) => event.era === era.id)
+            if (events.length === 0) return null
+            return (
+              <section key={era.id} aria-labelledby={`era-${era.id}`}>
+                <header className="mb-8 border-t-6 border-double border-navy pt-4 md:ml-[15rem]">
+                  <h2 id={`era-${era.id}`} className="text-title">
+                    {era.label}
+                  </h2>
+                  <p className="mt-1 text-sm font-semibold uppercase tracking-widest text-bronze">
+                    {era.range}
+                  </p>
+                </header>
+                <ol>
+                  {events.map((event) => (
+                    <TimelineItem key={event.id} event={event} />
+                  ))}
+                </ol>
+              </section>
+            )
+          })}
+        </div>
       </Container>
     </>
   )

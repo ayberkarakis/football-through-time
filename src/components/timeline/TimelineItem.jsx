@@ -1,0 +1,44 @@
+import { Users } from 'lucide-react'
+import { sourcesById } from '../../data/sources.js'
+import Citation from '../ui/Citation.jsx'
+
+/** One milestone: date on the left, card on the right, joined by a vertical rail. */
+export default function TimelineItem({ event }) {
+  const isWomen = event.theme === 'women'
+
+  return (
+    <li id={event.id} className="grid scroll-mt-24 gap-1 md:grid-cols-[13rem_1fr] md:gap-8">
+      <p className="font-display text-2xl text-forest md:pt-5 md:text-right">
+        {event.dateLabel}
+      </p>
+
+      <div className="relative border-l-2 border-navy/30 pb-10 pl-6 md:pl-8">
+        <span
+          className={`absolute top-2 -left-[9px] size-4 rounded-full border-2 border-cream md:top-7 ${
+            isWomen ? 'bg-bronze' : 'bg-forest'
+          }`}
+          aria-hidden="true"
+        />
+        <article
+          className={`border-t-4 bg-parchment p-5 md:p-6 ${
+            isWomen ? 'border-bronze' : 'border-forest'
+          }`}
+        >
+          {isWomen && (
+            <p className="mb-3 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-bronze">
+              <Users className="size-4" aria-hidden="true" />
+              Women&rsquo;s football
+            </p>
+          )}
+          <h3 className="text-2xl leading-tight">{event.title}</h3>
+          <p className="mt-3 leading-relaxed">{event.summary}</p>
+          <p className="mt-4 flex flex-wrap gap-x-2">
+            {event.sourceIds.map((id) => (
+              <Citation key={id} source={sourcesById[id]} />
+            ))}
+          </p>
+        </article>
+      </div>
+    </li>
+  )
+}

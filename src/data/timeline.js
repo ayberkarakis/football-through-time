@@ -1,4 +1,5 @@
 // Timeline milestones, sorted by `year` (negative = BCE). `sourceIds` must exist in sources.js.
+// `theme: "women"` marks events in the history of women's football.
 
 export const eras = [
   { id: "early", label: "Early games", range: "Before 1863" },
@@ -90,6 +91,7 @@ export const timeline = [
   },
   {
     id: "dick-kerr",
+    theme: "women",
     year: 1920,
     dateLabel: "26 December 1920",
     era: "global",
@@ -100,6 +102,7 @@ export const timeline = [
   },
   {
     id: "fa-ban",
+    theme: "women",
     year: 1921,
     dateLabel: "5 December 1921",
     era: "global",
@@ -140,6 +143,7 @@ export const timeline = [
   },
   {
     id: "ban-lifted",
+    theme: "women",
     year: 1971,
     dateLabel: "1971",
     era: "global",
@@ -150,6 +154,7 @@ export const timeline = [
   },
   {
     id: "womens-world-cup-1991",
+    theme: "women",
     year: 1991,
     dateLabel: "November 1991",
     era: "global",
@@ -200,6 +205,7 @@ export const timeline = [
   },
   {
     id: "womens-world-cup-2023",
+    theme: "women",
     year: 2023,
     dateLabel: "2023",
     era: "modern",
