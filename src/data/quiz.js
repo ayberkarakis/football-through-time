@@ -1,6 +1,9 @@
 // Quiz questions. `answer` is the index of the correct option.
 // `section` says which page covers the topic, so the result screen can link back to it.
 
+// Each attempt draws this many questions at random from the full set below.
+export const QUIZ_LENGTH = 5
+
 export const quizQuestions = [
   {
     id: "fa-year",

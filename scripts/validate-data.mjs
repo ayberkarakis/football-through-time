@@ -3,7 +3,7 @@
 import { countries } from '../src/data/countries.js'
 import { existsSync } from 'node:fs'
 import { imageCredits } from '../src/data/imageCredits.js'
-import { quizQuestions } from '../src/data/quiz.js'
+import { QUIZ_LENGTH, quizQuestions } from '../src/data/quiz.js'
 import { societyThemes, womensFootball } from '../src/data/society.js'
 import { sources } from '../src/data/sources.js'
 import { technologyTopics } from '../src/data/technology.js'
@@ -36,6 +36,8 @@ unique('countries', countries)
 unique('society', societyThemes)
 unique('technology', technologyTopics)
 unique('quiz', quizQuestions)
+if (quizQuestions.length < QUIZ_LENGTH)
+  errors.push(`quiz: needs at least ${QUIZ_LENGTH} questions, found ${quizQuestions.length}`)
 
 for (const s of sources) {
   if (!s.apa || !s.inText) errors.push(`source "${s.id}": missing apa or inText`)

@@ -1,4 +1,5 @@
 import { useReducer } from 'react'
+import { QUIZ_LENGTH } from '../data/quiz.js'
 
 function shuffle(items) {
   const copy = [...items]
@@ -9,9 +10,9 @@ function shuffle(items) {
   return copy
 }
 
-/** Shuffles question order and answer order. Each option records whether it is correct. */
+/** Draws QUIZ_LENGTH random questions and shuffles their answers. Each option records whether it is correct. */
 function buildDeck(questions) {
-  return shuffle(questions).map((q) => ({
+  return shuffle(questions).slice(0, QUIZ_LENGTH).map((q) => ({
     ...q,
     options: shuffle(
       q.options.map((text, index) => ({ text, isCorrect: index === q.answer })),

@@ -1,11 +1,11 @@
 import { ArrowRight, BookOpen, ListChecks, Shuffle } from 'lucide-react'
 import Button from '../ui/Button.jsx'
 
-export default function QuizIntro({ total, onStart }) {
+export default function QuizIntro({ length, bank, onStart }) {
   const points = [
-    { Icon: ListChecks, text: `${total} multiple-choice questions on the history in this site.` },
+    { Icon: ListChecks, text: `${length} multiple-choice questions on the history in this site.` },
     { Icon: BookOpen, text: 'After each answer you see an explanation and its source.' },
-    { Icon: Shuffle, text: 'Questions and answers are shuffled every time you play.' },
+    { Icon: Shuffle, text: `The questions are chosen at random from a set of ${bank}, so every attempt is different.` },
   ]
 
   return (

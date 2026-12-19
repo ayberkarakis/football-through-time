@@ -3,7 +3,7 @@ import QuizIntro from '../components/quiz/QuizIntro.jsx'
 import QuizResult from '../components/quiz/QuizResult.jsx'
 import Container from '../components/ui/Container.jsx'
 import PageHeader from '../components/ui/PageHeader.jsx'
-import { quizQuestions } from '../data/quiz.js'
+import { QUIZ_LENGTH, quizQuestions } from '../data/quiz.js'
 import useQuiz from '../hooks/useQuiz.js'
 import usePageTitle from '../hooks/usePageTitle.js'
 
@@ -22,7 +22,11 @@ export default function Quiz() {
       <Container className="py-12 sm:py-16">
         <div className="mx-auto max-w-3xl">
           {quiz.phase === 'intro' && (
-            <QuizIntro total={quizQuestions.length} onStart={quiz.start} />
+            <QuizIntro
+              length={QUIZ_LENGTH}
+              bank={quizQuestions.length}
+              onStart={quiz.start}
+            />
           )}
 
           {quiz.phase === 'playing' && (
