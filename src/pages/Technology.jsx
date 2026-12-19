@@ -12,6 +12,7 @@ export default function Technology() {
     <>
       <PageHeader
         kicker="Section 5"
+        motif="technology"
         title="Technology and Modern Football"
         intro="Television, video replays and data have changed how football is watched, refereed and played."
       />
@@ -22,7 +23,7 @@ export default function Technology() {
         ))}
       </Container>
 
-      <section className="bg-navy py-16 text-cream sm:py-20">
+      <section className="net-texture bg-navy py-16 text-cream sm:py-20">
         <Container className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
           <div>
             <p className="text-sm font-semibold uppercase tracking-widest text-gold">

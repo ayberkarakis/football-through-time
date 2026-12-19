@@ -41,6 +41,7 @@ export default function Sources() {
     <>
       <PageHeader
         kicker="References"
+        motif="corner"
         title="Sources"
         intro="Every historical claim on this site links to the references below. They follow APA 7th edition style and are listed alphabetically."
       />

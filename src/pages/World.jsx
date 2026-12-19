@@ -3,6 +3,7 @@ import CountryDetail from '../components/world/CountryDetail.jsx'
 import CountrySelector from '../components/world/CountrySelector.jsx'
 import Citation from '../components/ui/Citation.jsx'
 import Container from '../components/ui/Container.jsx'
+import { FootballMark } from '../components/ui/Motifs.jsx'
 import PageHeader from '../components/ui/PageHeader.jsx'
 import SectionHeading from '../components/ui/SectionHeading.jsx'
 import { countries } from '../data/countries.js'
@@ -47,6 +48,7 @@ export default function World() {
     <>
       <PageHeader
         kicker="Section 3"
+        motif="box"
         title="Around the World"
         intro="Football spread from Britain and other early centres to every continent. Choose a country to see how the game arrived and what it became."
       />
@@ -68,6 +70,7 @@ export default function World() {
           <ul className="mt-10 grid gap-8 md:grid-cols-3">
             {patterns.map(({ title, text }) => (
               <li key={title} className="border-t-4 border-forest pt-4">
+                <FootballMark className="mb-3 size-7 text-forest" />
                 <h3 className="text-2xl">{title}</h3>
                 <p className="mt-3 leading-relaxed">{text}</p>
               </li>

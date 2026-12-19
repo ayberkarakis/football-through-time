@@ -4,6 +4,7 @@ import { sourcesById } from '../../data/sources.js'
 import Button from '../ui/Button.jsx'
 import Citation from '../ui/Citation.jsx'
 import Container from '../ui/Container.jsx'
+import { CenterCircle } from '../ui/Motifs.jsx'
 import MilestoneList from '../ui/MilestoneList.jsx'
 import Photo from '../ui/Photo.jsx'
 import PullQuote from '../ui/PullQuote.jsx'
@@ -17,8 +18,9 @@ export default function WomensFootballFeature() {
     <section
       id="womens-football"
       aria-labelledby="womens-football-title"
-      className="scroll-mt-16 bg-forest py-16 text-cream sm:py-24"
+      className="mown-stripes-dark relative isolate scroll-mt-16 overflow-hidden bg-forest py-16 text-cream sm:py-24"
     >
+      <CenterCircle className="absolute -top-10 -right-10 -z-10 h-96 w-auto text-cream/10" />
       <Container>
         <p className="text-sm font-semibold uppercase tracking-widest text-gold-light">
           Case study

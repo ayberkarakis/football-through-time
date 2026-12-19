@@ -1,13 +1,18 @@
 import { Link } from 'react-router'
 import { navItems } from '../../data/navigation.js'
 import Container from '../ui/Container.jsx'
+import { CenterCircle, FootballMark } from '../ui/Motifs.jsx'
 
 export default function Footer() {
   return (
-    <footer className="border-t-4 border-double border-gold bg-navy text-cream">
+    <footer className="mown-stripes-dark relative isolate overflow-hidden border-t-4 border-double border-gold bg-navy text-cream">
+      <CenterCircle className="absolute -right-6 -bottom-10 -z-10 h-72 w-auto text-gold/15" />
       <Container className="grid gap-10 py-14 md:grid-cols-2">
         <div>
-          <p className="font-display text-2xl">Football Through Time</p>
+          <p className="flex items-center gap-2 font-display text-2xl">
+            <FootballMark className="size-7 text-gold" />
+            Football Through Time
+          </p>
           <p className="mt-3 max-w-sm leading-relaxed">
             An interactive history of football, from early ball games to the
             modern global game.

@@ -15,10 +15,12 @@ export default function Quiz() {
     <>
       <PageHeader
         kicker="Section 6"
+        motif="scoreboard"
         title="Quiz"
         intro="Test what you have learned about the history of football."
       />
 
+      <div className="mown-stripes-light">
       <Container className="py-12 sm:py-16">
         <div className="mx-auto max-w-3xl">
           {quiz.phase === 'intro' && (
@@ -35,6 +37,7 @@ export default function Quiz() {
               question={quiz.question}
               number={quiz.number}
               total={quiz.total}
+              results={quiz.answers.map((a) => a.correct)}
               selected={quiz.selected}
               isLast={quiz.isLast}
               onAnswer={quiz.answer}
@@ -52,6 +55,7 @@ export default function Quiz() {
           )}
         </div>
       </Container>
+      </div>
     </>
   )
 }

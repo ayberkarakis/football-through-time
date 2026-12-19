@@ -1,5 +1,6 @@
 import { ArrowRight, BookOpen, ListChecks, Shuffle } from 'lucide-react'
 import Button from '../ui/Button.jsx'
+import Scoreboard from './Scoreboard.jsx'
 
 export default function QuizIntro({ length, bank, onStart }) {
   const points = [
@@ -10,7 +11,13 @@ export default function QuizIntro({ length, bank, onStart }) {
 
   return (
     <section aria-labelledby="quiz-intro-title">
-      <h2 id="quiz-intro-title" className="text-title">
+      <Scoreboard
+        cells={[
+          { label: 'Questions per match', value: length },
+          { label: 'In the squad', value: bank },
+        ]}
+      />
+      <h2 id="quiz-intro-title" className="mt-10 text-title">
         How much do you know?
       </h2>
       <ul className="mt-8 space-y-4">

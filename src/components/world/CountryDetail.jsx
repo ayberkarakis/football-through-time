@@ -1,6 +1,7 @@
 import { CircleDot } from 'lucide-react'
 import { sourcesById } from '../../data/sources.js'
 import Citation from '../ui/Citation.jsx'
+import { PenaltyArea } from '../ui/Motifs.jsx'
 import Photo from '../ui/Photo.jsx'
 
 /** The full story for one country. */
@@ -9,8 +10,9 @@ export default function CountryDetail({ country }) {
     <section
       id="country-detail"
       aria-labelledby="country-name"
-      className="grid gap-8 border-t-6 border-double border-navy bg-parchment p-6 sm:p-10 lg:grid-cols-[16rem_1fr] lg:gap-12"
+      className="relative isolate grid gap-8 overflow-hidden border-t-6 border-double border-navy bg-parchment p-6 sm:p-10 lg:grid-cols-[16rem_1fr] lg:gap-12"
     >
+      <PenaltyArea className="absolute -top-4 -right-10 -z-10 w-80 text-navy/[.07]" />
       <div>
         <p className="font-display text-6xl leading-none text-forest sm:text-7xl">
           {country.keyYear}

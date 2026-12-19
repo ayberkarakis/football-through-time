@@ -1,8 +1,10 @@
-import { RotateCcw } from 'lucide-react'
+import { Check, RotateCcw, X } from 'lucide-react'
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router'
 import { navItems } from '../../data/navigation.js'
 import Button from '../ui/Button.jsx'
+import { CenterCircle } from '../ui/Motifs.jsx'
+import Scoreboard from './Scoreboard.jsx'
 
 const sectionPages = Object.fromEntries(
   navItems.map((item) => [item.to.slice(1), item]),
@@ -17,7 +19,7 @@ function verdict(score, total) {
   return 'Time to explore'
 }
 
-/** Final score, pages worth revisiting, and a review of missed questions. */
+/** Full-time scoreboard, pages worth revisiting, and a review of missed questions. */
 export default function QuizResult({ score, total, answers, onRestart }) {
   const headingRef = useRef(null)
   useEffect(() => headingRef.current?.focus(), [])
@@ -27,22 +29,55 @@ export default function QuizResult({ score, total, answers, onRestart }) {
 
   return (
     <section aria-labelledby="result-title">
-      <p className="text-sm font-semibold uppercase tracking-widest text-bronze">
-        {verdict(score, total)}
-      </p>
-      <h2
-        id="result-title"
-        ref={headingRef}
-        tabIndex={-1}
-        className="mt-2 text-hero outline-none"
-      >
-        {score} / {total}
-      </h2>
-      <p className="mt-4 text-lg">
+      {/* The scoreboard. */}
+      <div className="mown-stripes-dark relative isolate overflow-hidden border-2 border-gold bg-navy px-6 py-10 text-center text-cream shadow-[inset_0_-6px_0_0_rgb(194_161_77/0.35)] sm:py-14">
+        <CenterCircle halfwayLine={false} className="absolute top-1/2 left-1/2 -z-10 h-[150%] w-auto -translate-x-1/2 -translate-y-1/2 text-gold/15" />
+        <p className="text-sm font-semibold uppercase tracking-[0.3em] text-gold-light">
+          Full time
+        </p>
+        <h2
+          id="result-title"
+          ref={headingRef}
+          tabIndex={-1}
+          className="mt-3 font-display text-[clamp(4rem,2rem+10vw,8rem)] leading-none text-gold tabular-nums outline-none"
+        >
+          {score} / {total}
+        </h2>
+        <p className="mt-4 text-sm font-semibold uppercase tracking-widest">
+          {verdict(score, total)}
+        </p>
+      </div>
+
+      <Scoreboard
+        className="mt-3"
+        cells={[
+          { label: 'Correct', value: score },
+          { label: 'Missed', value: missed.length },
+          { label: 'Questions', value: total },
+        ]}
+      />
+
+      <p className="mt-6 text-lg">
         {missed.length === 0
           ? 'You answered every question correctly.'
           : `You missed ${missed.length} ${missed.length === 1 ? 'question' : 'questions'}.`}
       </p>
+
+      {/* Match events: one marker per question, in the order they were played. */}
+      <ol aria-label="Your answers, in order" className="mt-4 flex flex-wrap gap-3">
+        {answers.map(({ question, correct }, index) => (
+          <li
+            key={question.id}
+            className={`flex items-center gap-2 border-2 px-3 py-1.5 text-sm font-semibold ${
+              correct ? 'border-forest bg-forest text-cream' : 'border-brick bg-brick/10 text-brick'
+            }`}
+          >
+            {correct ? <Check className="size-4" aria-hidden="true" /> : <X className="size-4" aria-hidden="true" />}
+            <span>Question {index + 1}</span>
+            <span className="sr-only">{correct ? ': correct' : ': missed'}</span>
+          </li>
+        ))}
+      </ol>
 
       {revisit.length > 0 && (
         <div className="mt-10">

@@ -1,6 +1,7 @@
 import { Users } from 'lucide-react'
 import { sourcesById } from '../../data/sources.js'
 import Citation from '../ui/Citation.jsx'
+import { CornerArc } from '../ui/Motifs.jsx'
 import Photo from '../ui/Photo.jsx'
 
 /** One milestone: date on the left, card on the right, joined by a vertical rail. */
@@ -14,17 +15,21 @@ export default function TimelineItem({ event }) {
       </p>
 
       <div className="relative border-l-2 border-navy/30 pb-10 pl-6 md:pl-8">
+        {/* Centre-spot marker on the halfway-line rail. */}
         <span
-          className={`absolute top-2 -left-[9px] size-4 rounded-full border-2 border-cream md:top-7 ${
-            isWomen ? 'bg-bronze' : 'bg-forest'
+          className={`absolute top-2 -left-[11px] grid size-5 place-items-center rounded-full border-2 bg-cream md:top-6 ${
+            isWomen ? 'border-bronze' : 'border-forest'
           }`}
           aria-hidden="true"
-        />
+        >
+          <span className={`size-1.5 rounded-full ${isWomen ? 'bg-bronze' : 'bg-forest'}`} />
+        </span>
         <article
-          className={`border-t-4 bg-parchment p-5 md:p-6 ${
+          className={`relative isolate overflow-hidden border-t-4 bg-parchment p-5 md:p-6 ${
             isWomen ? 'border-bronze' : 'border-forest'
           }`}
         >
+          <CornerArc className="absolute top-0 right-0 -z-10 size-16 text-navy/15" />
           {isWomen && (
             <p className="mb-3 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-bronze">
               <Users className="size-4" aria-hidden="true" />

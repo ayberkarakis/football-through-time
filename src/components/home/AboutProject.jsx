@@ -28,7 +28,7 @@ export default function AboutProject() {
             {questions.map((question, index) => (
               <li key={question} className="flex gap-5">
                 <span
-                  className="font-display text-4xl leading-none text-forest"
+                  className="grid size-12 shrink-0 place-items-center rounded-full border-2 border-forest font-display text-2xl leading-none text-forest"
                   aria-hidden="true"
                 >
                   {index + 1}

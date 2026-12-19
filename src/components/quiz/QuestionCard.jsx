@@ -5,6 +5,8 @@ import { navItems } from '../../data/navigation.js'
 import { sourcesById } from '../../data/sources.js'
 import Button from '../ui/Button.jsx'
 import Citation from '../ui/Citation.jsx'
+import MatchProgress from './MatchProgress.jsx'
+import Scoreboard from './Scoreboard.jsx'
 
 const letters = ['A', 'B', 'C', 'D']
 const sectionPages = Object.fromEntries(
@@ -12,7 +14,7 @@ const sectionPages = Object.fromEntries(
 )
 
 /** One question with four options, instant feedback and an explanation. */
-export default function QuestionCard({ question, number, total, selected, isLast, onAnswer, onNext }) {
+export default function QuestionCard({ question, number, total, results, selected, isLast, onAnswer, onNext }) {
   const headingRef = useRef(null)
   const nextRef = useRef(null)
   const answered = selected !== null
@@ -27,18 +29,20 @@ export default function QuestionCard({ question, number, total, selected, isLast
   return (
     <section aria-labelledby="question-text">
       <div className="mb-8">
-        <div className="flex items-baseline justify-between text-sm font-semibold uppercase tracking-widest">
+        <Scoreboard
+          cells={[
+            { label: 'Question', value: `${number}/${total}` },
+            { label: 'Correct', value: results.filter(Boolean).length },
+            { label: 'Missed', value: results.filter((r) => !r).length },
+          ]}
+        />
+        <div className="mt-4 flex items-baseline justify-between text-sm font-semibold uppercase tracking-widest">
           <span>
             Question {number} of {total}
           </span>
           <span className="text-bronze">{page?.label}</span>
         </div>
-        <div className="mt-3 h-2 bg-parchment" aria-hidden="true">
-          <div
-            className="h-full bg-forest transition-[width]"
-            style={{ width: `${(number / total) * 100}%` }}
-          />
-        </div>
+        <MatchProgress total={total} current={number} results={results} />
       </div>
 
       <h2
@@ -66,7 +70,7 @@ export default function QuestionCard({ question, number, total, selected, isLast
                 onClick={() => onAnswer(index)}
                 className={`flex min-h-14 w-full items-center gap-4 border-2 px-4 py-3 text-left text-lg transition-colors disabled:cursor-default ${style}`}
               >
-                <span className="grid size-8 shrink-0 place-items-center border border-current text-sm font-semibold">
+                <span className="grid size-8 shrink-0 place-items-center rounded-full border border-current text-sm font-semibold">
                   {letters[index]}
                 </span>
                 <span className="flex-1">{option.text}</span>

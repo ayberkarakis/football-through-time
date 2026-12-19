@@ -58,3 +58,36 @@
     }
   }
 }
+
+/* Football atmosphere. All of these are built from palette tokens at low strength. */
+@utility mown-stripes-dark {
+  /* Alternating mown-grass bands on navy or forest. */
+  background-image: repeating-linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--color-cream) 3%, transparent) 0 4.5rem,
+    transparent 4.5rem 9rem
+  );
+}
+
+@utility mown-stripes-light {
+  /* The same bands on cream, in forest. */
+  background-image: repeating-linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--color-forest) 4%, transparent) 0 5rem,
+    transparent 5rem 10rem
+  );
+}
+
+@utility net-texture {
+  /* Goal-net mesh. */
+  background-image:
+    repeating-linear-gradient(45deg, color-mix(in srgb, var(--color-cream) 5%, transparent) 0 1px, transparent 1px 16px),
+    repeating-linear-gradient(-45deg, color-mix(in srgb, var(--color-cream) 5%, transparent) 0 1px, transparent 1px 16px);
+}
+
+@utility floodlights {
+  /* Two soft pools of light from the top corners, like stadium floodlights. */
+  background-image:
+    radial-gradient(60rem 28rem at 12% -8%, color-mix(in srgb, var(--color-gold) 15%, transparent), transparent 70%),
+    radial-gradient(60rem 28rem at 88% -8%, color-mix(in srgb, var(--color-gold) 10%, transparent), transparent 70%);
+}

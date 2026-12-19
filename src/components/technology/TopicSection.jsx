@@ -2,9 +2,21 @@ import { ChartNoAxesCombined, ScanEye, Smartphone, Tv } from 'lucide-react'
 import { sourcesById } from '../../data/sources.js'
 import Citation from '../ui/Citation.jsx'
 import MilestoneList from '../ui/MilestoneList.jsx'
+import { GoalLineTech, SignalArcs, TacticsDiagram, Viewfinder } from '../ui/Motifs.jsx'
 import Photo from '../ui/Photo.jsx'
 
 const icons = { Tv, ScanEye, ChartNoAxesCombined, Smartphone }
+
+// A small football motif for each topic: signal, goal line and VAR, tactics board, signal.
+const motifs = {
+  television: <SignalArcs className="h-12 w-auto" />,
+  officiating: <GoalLineTech className="h-16 w-auto" />,
+  analytics: <TacticsDiagram className="h-16 w-auto" />,
+  digital: <SignalArcs className="h-12 w-auto" />,
+}
+
+// Television and video review are about cameras, so their pictures get a viewfinder frame.
+const viewfinderTopics = new Set(['television', 'officiating'])
 
 /** One technology topic: icon and title on the left, story and milestones on the right. */
 export default function TopicSection({ topic }) {
@@ -21,7 +33,16 @@ export default function TopicSection({ topic }) {
         <h2 id={`${topic.id}-title`} className="mt-4 text-3xl sm:text-4xl">
           {topic.title}
         </h2>
-        <Photo id={topic.image} label={topic.title} className="mt-6 max-w-sm lg:max-w-none" />
+        <div aria-hidden="true" className="mt-4 text-forest/70">
+          {motifs[topic.id]}
+        </div>
+        {viewfinderTopics.has(topic.id) ? (
+          <Viewfinder className="mt-5 max-w-sm text-bronze lg:max-w-none">
+            <Photo id={topic.image} label={topic.title} className="text-navy" />
+          </Viewfinder>
+        ) : (
+          <Photo id={topic.image} label={topic.title} className="mt-6 max-w-sm lg:max-w-none" />
+        )}
       </div>
 
       <div>

@@ -14,6 +14,7 @@ export default function Society() {
     <>
       <PageHeader
         kicker="Section 4"
+        motif="stands"
         title="Football and Society"
         intro="Football is more than a game. It has reflected, and sometimes shaped, questions of national identity, politics, class, gender and globalization."
       />

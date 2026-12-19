@@ -1,8 +1,9 @@
-import { CircleDot, Menu, X } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { Link, NavLink } from 'react-router'
 import { navItems } from '../../data/navigation.js'
 import Container from '../ui/Container.jsx'
+import { FootballMark } from '../ui/Motifs.jsx'
 
 const linkClasses = ({ isActive }) =>
   `block border-b-2 py-2 underline-offset-8 transition-colors hover:text-gold ${
@@ -22,14 +23,14 @@ export default function Navbar() {
   }, [open])
 
   return (
-    <header className="sticky top-0 z-50 border-b-4 border-double border-gold bg-navy text-cream">
+    <header className="mown-stripes-dark sticky top-0 z-50 border-b-4 border-double border-gold bg-navy text-cream">
       <Container className="flex h-16 items-center justify-between">
         <Link
           to="/"
           onClick={close}
           className="flex items-center gap-2 font-display text-xl"
         >
-          <CircleDot className="size-6 text-gold" aria-hidden="true" />
+          <FootballMark className="size-7 text-gold" />
           Football Through Time
         </Link>
 

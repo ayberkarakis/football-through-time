@@ -2,6 +2,7 @@ import { ArrowRight, BookOpen, Cpu, Globe, History, Trophy, Users } from 'lucide
 import { Link } from 'react-router'
 import { navItems } from '../../data/navigation.js'
 import Container from '../ui/Container.jsx'
+import { PenaltyArea } from '../ui/Motifs.jsx'
 import SectionHeading from '../ui/SectionHeading.jsx'
 
 const icons = { History, Globe, Users, Cpu, Trophy, BookOpen }
@@ -9,7 +10,8 @@ const icons = { History, Globe, Users, Cpu, Trophy, BookOpen }
 /** Magazine-style table of contents linking to every section. */
 export default function Contents() {
   return (
-    <section className="bg-parchment py-16 sm:py-24">
+    <section className="relative isolate overflow-hidden bg-parchment py-16 sm:py-24">
+      <PenaltyArea className="absolute -top-8 -right-12 -z-10 w-96 text-navy/[.06]" />
       <Container>
         <SectionHeading
           title="In this issue"
