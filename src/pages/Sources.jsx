@@ -120,7 +120,7 @@ export default function Sources() {
           ) : (
             <ul className="mt-4 space-y-3">
               {imageCredits.map((credit) => (
-                <li key={credit.id} className="pl-8 leading-relaxed -indent-8">
+                <li key={credit.id} className="pl-8 leading-relaxed -indent-8 [overflow-wrap:anywhere]">
                   {formatImageCredit(credit)}
                 </li>
               ))}
