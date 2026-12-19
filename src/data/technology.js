@@ -4,6 +4,7 @@
 export const technologyTopics = [
   {
     id: "television",
+    image: "tv-1951-eindhoven",
     title: "Television and broadcasting",
     icon: "Tv",
     summary:
@@ -41,6 +42,7 @@ export const technologyTopics = [
   },
   {
     id: "analytics",
+    image: "formation-2-3-5",
     title: "Data and analytics",
     icon: "ChartNoAxesCombined",
     summary:

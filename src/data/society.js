@@ -42,6 +42,7 @@ export const societyThemes = [
   },
   {
     id: "globalization",
+    image: "fanfest-frankfurt-2006",
     title: "Globalization",
     summary:
       "Players, money and fans now move across borders more freely than ever.",
