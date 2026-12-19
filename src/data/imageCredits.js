@@ -178,6 +178,32 @@ export const imageCredits = [
     caption: "Fans photograph themselves with the footballer Kaká in Houston, 2015.",
     position: "50% 40%",
   },
+  {
+    id: "emperors-cup-2018",
+    file: "emperors-cup-2018.jpg",
+    title: "2018 Emperor's Cup Final",
+    creator: "Aru otoko (ある男)",
+    year: "2018",
+    source: commons,
+    url: "https://commons.wikimedia.org/wiki/File:2018_Emperor%27s_Cup_Final.jpg",
+    licence: "CC0 (public domain dedication)",
+    alt: "A floodlit stadium with a roofed grandstand and a green pitch, with fans in red on the right and yellow on the left.",
+    caption: "The 2018 Emperor's Cup final, Urawa Red Diamonds v Vegalta Sendai, at Saitama Stadium 2002. A modern photograph.",
+    position: "50% 50%",
+  },
+  {
+    id: "nigeria-argentina-2018",
+    file: "nigeria-argentina-2018.jpg",
+    title: "Nigeria national team before the match against Argentina, 2018 World Cup",
+    creator: "Kirill Venediktov (Кирилл Венедиктов), via soccer.ru",
+    year: "2018",
+    source: commons,
+    url: "https://commons.wikimedia.org/wiki/File:NIG-ARG_(2).jpg",
+    licence: "CC BY-SA 3.0 (soccer.ru permission recorded on Commons)",
+    alt: "Nigeria players in black-and-white patterned shirts stand in a line with hands on hearts, beside children in yellow shirts and red shorts.",
+    caption: "Nigeria's players line up before their 2018 World Cup match against Argentina, 26 June 2018. A modern photograph.",
+    position: "60% 40%",
+  },
 ]
 
 export const imageCreditsById = Object.fromEntries(imageCredits.map((c) => [c.id, c]))

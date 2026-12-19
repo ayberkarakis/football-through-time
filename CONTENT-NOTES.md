@@ -49,8 +49,10 @@ I wrote these from general knowledge of the literature and could not check page 
 
 ## Images
 
-13 openly licensed or public-domain images are stored in `src/assets/images/historic/` and credited in `src/data/imageCredits.js` (shown on the Sources page). Each licence was read from the file's Wikimedia Commons page. Commons tags are community-reviewed, so re-open each source link before you submit. Several images are prints, paintings or a caricature, not photographs, and each caption says so.
+15 openly licensed or public-domain images are stored in `src/assets/images/historic/` and credited in `src/data/imageCredits.js` (shown on the Sources page). Each licence was read from the file's Wikimedia Commons page. Commons tags are community-reviewed, so re-open each source link before you submit. Several images are prints, paintings or diagrams, not photographs, and each caption says so.
 
 The Dick, Kerr Ladies team photograph has an unknown photographer and an uncertain date (Commons gives 1923); its public-domain status is Commons' claim and is not independently verified.
 
-Placeholders ("Image to be added") remain for: Nigeria, Japan, the Globalization theme, Television and broadcasting, and Data and analytics. Add a verified image and its `imageCredits.js` entry, then set the `image` field on that item.
+The Japan and Nigeria images are modern (2018) photographs, not historical ones, and their captions say so; no suitable historical image was found. The Nigeria photo is CC BY-SA 3.0 through a soccer.ru permission that Commons records (its Russian description mentions a goal, so the caption relies only on the date and match category); the Japan photo is CC0.
+
+Placeholders ("Image to be added") remain for: the Globalization theme, Television and broadcasting, and Data and analytics. Add a verified image and its `imageCredits.js` entry, then set the `image` field on that item.

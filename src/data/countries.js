@@ -131,6 +131,7 @@ export const countries = [
   },
   {
     id: "nigeria",
+    image: "nigeria-argentina-2018",
     name: "Nigeria",
     region: "Africa",
     keyYear: "1996",
@@ -151,6 +152,7 @@ export const countries = [
   },
   {
     id: "japan",
+    image: "emperors-cup-2018",
     name: "Japan",
     region: "Asia",
     keyYear: "1873",
